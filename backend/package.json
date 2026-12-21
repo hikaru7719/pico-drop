@@ -4,11 +4,11 @@
 	"private": true,
 	"type": "module",
 	"dependencies": {
-		"@simplewebauthn/server": "14.0.3",
+		"@simplewebauthn/server": "14.2.0",
 		"hono": "4.13.13"
 	},
 	"devDependencies": {
-		"@types/node": "26.6.6",
+		"@types/node": "26.6.12",
 		"typescript": "7.0.2"
 	}
 }
